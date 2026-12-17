@@ -1,0 +1,17 @@
+{
+  "name": "Ngày mình thương nhau",
+  "short_name": "Thương nhau",
+  "description": "Chó Béo và Vợ Cún đã thương nhau bao nhiêu ngày rồi.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1624",
+  "theme_color": "#0b1624",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
